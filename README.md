@@ -57,6 +57,7 @@ Verified is a second check by the maintainer, against the datasheet and in a boa
 | Part | Symbol | Footprint | 3D model | Source | Datasheet checked | Verified | Used in |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | solar_cooker_logo | | ✓ | | Unknown | n/a, a logo | todo | ds3231, bme680, max31865, microsd |
+| CD74HC4050M96 | ✓ | | | Own symbol, one box drawn as the package (KiCad's `4xxx:4050` draws six separate buffers). Checked against the [TI datasheet SCHS205I](https://www.ti.com/lit/ds/symlink/cd74hc4050.pdf) | 2026-12-21 | todo | microsd, testing-station |
 | MIC5225-3.3YM5 | ✓ | | | Own symbol, from KiCad's MIC5504-3.3YM5 with the same pins. Checked against the [Microchip datasheet DS20006683](https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/MIC5225-Ultra-Low-Quiescent-Current-150mA-MicroCap-Low-Dropout-Regulator-DS20006683.pdf) | 2026-12-21 | todo | max31865 |
 | MEM2061-01-188-00-A | | ✓ | ✓ | SnapEDA (GCT's CAD partner), checked against [GCT drawing MEM2061](https://gct.co/connector/mem2061) of 2015-06-15. Its model is turned by 90°, so the footprint needs no rotation | 2026-09-27 | todo | microsd, testing-station |
 | 393570004 | | | ✓ | Molex STEP (2015), for KiCad's `TerminalBlock_4Ucon_1x04_P3.50mm_Horizontal` with offset 5.25 0.25 0, rotation -90 0 -180. Holes checked against [Molex SD-39357-001](https://tools.molex.com/pdm_docs/sd/393570004_sd.pdf) | 2026-09-27 | todo | max31865, testing-station |
