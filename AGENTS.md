@@ -29,6 +29,7 @@ symbols/solar_cooker.kicad_sym      # all symbols, one library
 footprints/solar_cooker.pretty/     # all footprints, one .kicad_mod per part
 3dmodels/                           # <part>.step in lowercase, named by the footprints
 design-rules/                       # custom DRC rules, <maker>-<class>.kicad_dru
+justfile                            # recipes: klc (the library conventions check)
 README.md                           # use in a board, layout, the register of parts
 .github/CODEOWNERS                  # who approves pull requests
 .agents/                            # commit and documentation conventions
@@ -49,9 +50,36 @@ parts against datasheets, and change text files (the register, the design rules,
 
 ## Setup
 
-Nothing to install for the files. The check needs KiCad 10 (`kicad-cli`).
+Nothing to install for the files. The checks need KiCad 10 (`kicad-cli`), `just`, `git`
+and `python3`.
 
 ## Checks
+
+```bash
+just klc   # KiCad's library conventions: errors fail, warnings are shown
+```
+
+The parts follow the [KLC](https://klc.kicad.org/), its reference designators included: `U`
+for a chip, `BT` for a battery, `JP` for a solder jumper. A new or changed part has no
+errors in `just klc` before its commit. Where we differ:
+
+- The 3D models are in this repository, not in KiCad's own folder (F9.3), so a clone and
+  the CI have them. `just klc` checks a copy of the footprints with KiCad's path in it.
+- The logo is not checked, because it is a graphic and not a part.
+- The BOM fields (Manufacturer, MPN, Supplier, SPN) give a warning (S6.2), which is fine.
+
+A symbol that has to break another rule gets a private `KLC_<rule>` field that says why,
+KiCad's own
+[exception system](https://gitlab.com/groups/kicad/libraries/-/wikis/KLC-Exception-System).
+Footprints do not have that yet.
+
+The checker covers 36 of the 84 rules (2026-12-21). By hand, for each part:
+
+- The pads and pins against the datasheet (F4.1), pin 1 at the top left (F4.2), a thermal
+  pad (F4.4).
+- The 3D model lines up with the pads (M2.2), and its license lets us share it (M1.1).
+- Pins connect on the outside of the symbol (S3.5), and an active-low pin has a bar,
+  `~{RST}` (S4.7).
 
 The libraries stay in KiCad 10 format and the register matches them: the check in
 [.agents/commit_conventions.md](.agents/commit_conventions.md), run on a copy. Each 3D
@@ -104,4 +132,6 @@ link check: [.agents/documentation_conventions.md](.agents/documentation_convent
 
 - agents.md spec: <https://agents.md/>
 - KiCad library conventions: <https://klc.kicad.org/>
+- Their checker, pinned in the `justfile` because KiCad plans to move its folder:
+  <https://gitlab.com/kicad/libraries/kicad-library-tools/-/blob/main/library_utils/README.md>
 - KiCad file formats: <https://dev-docs.kicad.org/en/file-formats/>

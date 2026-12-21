@@ -15,7 +15,8 @@ kicad-cli fp upgrade --force <copy of footprints/solar_cooker.pretty>
 ```
 
 Run on a copy and compare with the original: no difference means the files are
-current. Each 3D model a footprint names exists in `3dmodels/`.
+current. Each 3D model a footprint names exists in `3dmodels/`. The part the commit adds
+or changes has no errors in `just klc`.
 
 ## Types
 

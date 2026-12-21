@@ -5,7 +5,8 @@
 Shared KiCad library for the board repos of
 [solar-cooker-UHasselt](https://github.com/solar-cooker-UHasselt): the symbols,
 footprints and 3D models KiCad's own library does not have. Each part is here once,
-checked against its datasheet, instead of copied between boards.
+checked against its datasheet, instead of copied between boards. The parts follow KiCad's
+own library conventions, the [KLC](https://klc.kicad.org/), which `just klc` checks.
 
 ## Use it in a board repo
 
