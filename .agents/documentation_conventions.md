@@ -26,10 +26,10 @@ conventions allow for a list of what ships.
 ## Exceptions
 
 - **Part names.** A footprint is named after its part as printed, with its capitals and
-  hyphens: `MEM2061-01-188-00-A.kicad_mod`. Its 3D model is the same name in lowercase,
-  `mem2061-01-188-00-a.step`, as the README's layout says.
-- **`solar_cooker.pretty/`.** A footprint library is a directory KiCad names
-  `<library>.pretty`, after the library name `solar_cooker` the boards use.
+  hyphens: `MEM2061-01-188-00-A.kicad_mod`. Its 3D model has the same name,
+  `MEM2061-01-188-00-A.step`, as the KLC asks (F9.3).
+- **`solar_cooker.pretty/` and `solar_cooker.3dshapes/`.** KiCad's names for a directory of
+  footprints and one of 3D models, after the library name `solar_cooker` the boards use.
 - **Design rules.** `<maker>-<class>.kicad_dru`, with hyphens, e.g.
   `eurocircuits-proto-6c.kicad_dru`. Boards name it in their justfile (`rules`), so a
   rename is a change in every board.

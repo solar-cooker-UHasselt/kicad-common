@@ -27,7 +27,7 @@ CI.
 ```
 symbols/solar_cooker.kicad_sym      # all symbols, one library
 footprints/solar_cooker.pretty/     # all footprints, one .kicad_mod per part
-3dmodels/                           # <part>.step in lowercase, named by the footprints
+solar_cooker.3dshapes/              # 3D models, <part>.step, named by the footprints
 design-rules/                       # custom DRC rules, <maker>-<class>.kicad_dru
 justfile                            # recipes: klc (the library conventions check)
 README.md                           # use in a board, layout, the register of parts
@@ -41,7 +41,7 @@ README.md                           # use in a board, layout, the register of pa
 | -------------------------------- | ------------------------------------------------------------------------------ |
 | A symbol                         | `symbols/solar_cooker.kicad_sym`, in KiCad's symbol editor                     |
 | A footprint                      | `footprints/solar_cooker.pretty/<part>.kicad_mod`, in KiCad's footprint editor |
-| A 3D model                       | `3dmodels/<part>.step`, and the footprint that names it                        |
+| A 3D model                       | `solar_cooker.3dshapes/<part>.step`, and the footprint that names it           |
 | A board maker's limits           | `design-rules/<maker>-<class>.kicad_dru`                                       |
 | Where a part came from, its date | its row in the README's register                                               |
 
@@ -83,8 +83,8 @@ The checker covers 36 of the 84 rules (2026-12-21). By hand, for each part:
 
 The libraries stay in KiCad 10 format and the register matches them: the check in
 [.agents/commit_conventions.md](.agents/commit_conventions.md), run on a copy. Each 3D
-model a footprint names exists in `3dmodels/`. A change is then tested in a board: its
-submodule pointed at the change, `just check` there.
+model a footprint names exists in `solar_cooker.3dshapes/`. A change is then tested in a
+board: its submodule pointed at the change, `just check` there.
 
 Before finishing, re-read the diff and check it follows existing patterns, is minimal
 (nothing unrelated touched), and passes the check. (Our convention.)
