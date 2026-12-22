@@ -1,0 +1,251 @@
+(footprint "500SSP1S2M2QEA"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "E-Switch 500 series slide switch, SPDT, on-none-on, 7.24 mm actuator, straight PC pins, https://configured-product-images.s3.amazonaws.com/Datasheets/500.pdf")
+	(tags "slide switch SPDT E-Switch 500")
+	(property "Reference" "REF**"
+		(at 4.7 -4.5 0)
+		(layer "F.SilkS")
+		(uuid "2966496f-9258-4e1a-a116-fe190eff847a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "500SSP1S2M2QEA"
+		(at 4.7 4.5 0)
+		(layer "F.Fab")
+		(uuid "cccf53cf-77b6-4230-a279-05ec95d986d2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5122cf95-a06a-4094-bb1b-b49f76472051")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2eab685b-5cd2-4276-9be1-4ce4497b7055")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.06 -3.71)
+		(end -2.06 -1.6)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "572da002-136b-428e-9c33-b7939754dd9a")
+	)
+	(fp_line
+		(start -2.06 -3.71)
+		(end 0 -3.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d4571c50-beec-4d5d-84e4-73b2be508254")
+	)
+	(fp_line
+		(start -1.76 -3.41)
+		(end 11.16 -3.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e6fb36d9-d137-45d1-8768-386d91b6d85c")
+	)
+	(fp_line
+		(start -1.76 3.41)
+		(end -1.76 -3.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "53ee5d44-0560-4222-a35c-b599c4b91ec0")
+	)
+	(fp_line
+		(start 11.16 -3.41)
+		(end 11.16 3.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4fa6b60a-1d09-4d3c-b464-146cd9bb6d45")
+	)
+	(fp_line
+		(start 11.16 3.41)
+		(end -1.76 3.41)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6c486da4-cf39-4bf3-8156-395ca729c0ad")
+	)
+	(fp_line
+		(start -1.9 -3.55)
+		(end 11.3 -3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3b6533e1-e08d-44db-9fa6-7cba5d23f66a")
+	)
+	(fp_line
+		(start -1.9 3.55)
+		(end -1.9 -3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "510b52e6-4f5f-4d0c-931b-41584249e9ab")
+	)
+	(fp_line
+		(start 11.3 -3.55)
+		(end 11.3 3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "804c5026-8c89-4dd5-acac-777cefc249be")
+	)
+	(fp_line
+		(start 11.3 3.55)
+		(end -1.9 3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8c6a8d93-7973-48b9-a8d9-4660c64b4c4d")
+	)
+	(fp_line
+		(start -1.65 -2.3)
+		(end -0.65 -3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "320a5b0d-9e01-439f-8a0f-c5a46a93bd9a")
+	)
+	(fp_line
+		(start -1.65 3.3)
+		(end -1.65 -2.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7554bdcf-80e2-4eb6-976e-22121ee41544")
+	)
+	(fp_line
+		(start -0.65 -3.3)
+		(end 11.05 -3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b72877fc-442f-417a-9670-4b662b233e78")
+	)
+	(fp_line
+		(start 11.05 -3.3)
+		(end 11.05 3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f59642bf-b970-4723-84c0-b9c348780025")
+	)
+	(fp_line
+		(start 11.05 3.3)
+		(end -1.65 3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6e40962b-a3b7-4d76-8fad-f32df2c754d7")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 4.7 0 0)
+		(layer "F.Fab")
+		(uuid "2c1a3458-18ec-4289-ba76-002646a1ea9e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2.775 2.775)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "154d4ce1-c320-4b5f-b9e2-7f901875e060")
+	)
+	(pad "2" thru_hole circle
+		(at 4.7 0)
+		(size 2.775 2.775)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1edaea2b-973a-439a-8d4d-677475fa39f8")
+	)
+	(pad "3" thru_hole circle
+		(at 9.4 0)
+		(size 2.775 2.775)
+		(drill 1.85)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1dd638ff-32b3-4903-8300-d1c1fb65f299")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/kicad-common/solar_cooker.3dshapes/500SSP1S2M2QEA.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
