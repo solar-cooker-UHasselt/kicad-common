@@ -39,7 +39,7 @@ copy: `just rules` in the board repo copies the file its justfile names, and
 `just check` fails when the copy differs. Change the rules here, never in KiCad's
 Board Setup.
 
-What Eurocircuits offers and can make, with its part codes, is in
+The sizes to draw with and the part codes of Eurocircuits are in
 [docs/eurocircuits.md](docs/eurocircuits.md).
 
 ## Layout

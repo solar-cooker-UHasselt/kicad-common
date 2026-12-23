@@ -20,8 +20,8 @@ conventions allow for a list of what ships.
 
 ## Where things go
 
-- **`docs/`**: what a board maker offers and can make, one file per maker, linked from
-  the README.
+- **`docs/`**: the sizes and part codes for a board maker, one file per maker, linked
+  from the README. How to order is not here.
 - **`.agents/`**: `commit_conventions.md` (types, scopes, the library check, one part
   per commit), `documentation_conventions.md` (this file).
 
