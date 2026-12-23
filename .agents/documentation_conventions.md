@@ -12,16 +12,17 @@ Each document and the one type it is:
 | `README.md`                            | how-to    |
 | `AGENTS.md`                            | reference |
 | `docs/eurocircuits.md`                 | reference |
+| `docs/parts.md`                        | reference |
 | `.agents/commit_conventions.md`        | reference |
 | `.agents/documentation_conventions.md` | reference |
 
-The README's register of parts is reference inside the how-to, as the shared
+The README's tables of parts are reference inside the how-to, as the shared
 conventions allow for a list of what ships.
 
 ## Where things go
 
-- **`docs/`**: the sizes and part codes for a board maker, one file per maker, linked
-  from the README. How to order is not here.
+- **`docs/`**: the register of parts (`parts.md`), and the sizes and part codes for a board
+  maker, one file per maker, linked from the README. How to order is not here.
 - **`.agents/`**: `commit_conventions.md` (types, scopes, the library check, one part
   per commit), `documentation_conventions.md` (this file).
 

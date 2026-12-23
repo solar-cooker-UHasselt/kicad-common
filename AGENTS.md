@@ -4,7 +4,7 @@ Guidance for AI coding agents working in this repository. `CLAUDE.md` is a symli
 this file.
 
 Make sure to also read [`README.md`](README.md) for the human-facing docs: how a board
-mounts this library, the layout, and the register of every part.
+mounts this library and the parts in it.
 
 ## Project overview
 
@@ -30,8 +30,9 @@ footprints/solar_cooker.pretty/     # all footprints, one .kicad_mod per part
 solar_cooker.3dshapes/              # 3D models, <part>.step, named by the footprints
 design-rules/                       # custom DRC rules, <maker>-<class>.kicad_dru
 docs/eurocircuits.md                # sizes and part codes for our board maker
+docs/parts.md                       # the register: source, datasheet and check of each part
 justfile                            # recipes: klc (the library conventions check)
-README.md                           # use in a board, layout, the register of parts
+README.md                           # the parts in short, the commands, a new board
 .github/CODEOWNERS                  # who approves pull requests
 .agents/                            # commit and documentation conventions
 ```
@@ -44,7 +45,7 @@ README.md                           # use in a board, layout, the register of pa
 | A footprint                      | `footprints/solar_cooker.pretty/<part>.kicad_mod`, in KiCad's footprint editor |
 | A 3D model                       | `solar_cooker.3dshapes/<part>.step`, and the footprint that names it           |
 | A board maker's limits           | `design-rules/<maker>-<class>.kicad_dru`                                       |
-| Where a part came from, its date | its row in the README's register                                               |
+| Where a part came from, its date | its entry in `docs/parts.md`, and its row in the README                         |
 
 The maintainer edits symbols and footprints in KiCad. Agents read the files, check
 parts against datasheets, and change text files (the register, the design rules, docs).
@@ -97,7 +98,7 @@ Before finishing, re-read the diff and check it follows existing patterns, is mi
 
 ## Security
 
-- No secrets, no CI. Datasheet PDFs stay in `tmp/`, never committed: a register row
+- No secrets, no CI. Datasheet PDFs stay in `tmp/`, never committed: `docs/parts.md`
   links the datasheet instead.
 - Never commit `tmp/`, backups or lock files. `.gitignore` covers them.
 
@@ -108,7 +109,7 @@ manually. Do not run `git commit` / `git push` / `git add` unless explicitly tol
 (Our convention.)
 
 Use the `propose-commit` skill: Conventional Commits, one part per commit with its
-register row, the message handed over in `tmp/`. This repo's types, scopes and rules:
+register entry, the message handed over in `tmp/`. This repo's types, scopes and rules:
 [.agents/commit_conventions.md](.agents/commit_conventions.md). **Never use em dashes or
 semicolons** in commit messages or any written output. (Our convention.)
 

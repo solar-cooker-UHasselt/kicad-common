@@ -6,8 +6,8 @@ reads this file first and follows it where the two differ.
 ## Check
 
 Every commit leaves the libraries in KiCad 10 format, loadable, and the register in
-`README.md` matching what is in them. For a changed library, KiCad writes it back
-unchanged:
+`docs/parts.md` and the tables in `README.md` matching what is in them. For a changed
+library, KiCad writes it back unchanged:
 
 ```bash
 kicad-cli sym upgrade --force <copy of symbols/solar_cooker.kicad_sym>
@@ -25,7 +25,7 @@ Choose by the change's *nature*, not by copying past messages.
 
 | Type    | When to use                                                   |
 | ------- | ------------------------------------------------------------- |
-| `feat`  | A new part (symbol, footprint, model) and its register row    |
+| `feat`  | A new part (symbol, footprint, model) and its register entry  |
 | `fix`   | Corrects a part: a pin, a pad, a dimension, a wrong model     |
 | `build` | KiCad file format upgrades of the libraries                   |
 | `docs`  | README and the register, without a part change                |
@@ -38,8 +38,8 @@ Optional. The part name, for example `feat(MAX31865ATP+): add symbol, footprint 
 
 ## Rules
 
-- One part per commit, with its register row in the same commit.
-- A part is only added after checking it against its datasheet, and its register row
+- One part per commit, with its register entry and README row in the same commit.
+- A part is only added after checking it against its datasheet, and its register entry
   says when.
 - A fix to a part reaches the boards only when they update their submodule, so its
   body says which boards use the part.
