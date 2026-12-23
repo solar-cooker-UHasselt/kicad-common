@@ -70,3 +70,8 @@ Verified is a second check by the maintainer, against the datasheet and in a boa
 | TBA_1-0519 | | | ✓ | Traco STEP (2018), for KiCad's `Converter_DCDC_TRACO_TBA1-xxxx_THT` with offset -30.8 36.84 -11, rotation 0 0 -90. KiCad has no model for it. Checked against the [Traco TBA 1 datasheet](https://www.tracopower.com/products/tba1.pdf) | 2026-12-22 | todo | testing-station |
 | 393570003 | | | ✓ | Molex STEP (2015), for KiCad's `TerminalBlock_4Ucon_1x03_P3.50mm_Horizontal` with offset 3.5 0.25 0, rotation -90 0 180. Holes checked against [Molex SD-39357-001](https://tools.molex.com/pdm_docs/sd/393570004_sd.pdf) | 2026-12-22 | todo | testing-station |
 | ABX00087 | | | ✓ | Arduino's own [UNO R4 WiFi](https://docs.arduino.cc/hardware/uno-r4-wifi/) model (CC BY-SA 4.0), for KiCad's `PinSocket_1x08_P2.54mm_Vertical` with offset 50.5 45.5 17.5, rotation -180 0 90 | n/a, a model only | todo | testing-station |
+
+## License
+
+[CC BY-SA 4.0](LICENSE), copyright (C) 2026 solar-cooker-UHasselt contributors. The 3D
+models from Molex, E-Switch and Traco belong to their makers and are not covered.
