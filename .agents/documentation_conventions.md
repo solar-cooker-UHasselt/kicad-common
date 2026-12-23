@@ -11,6 +11,7 @@ Each document and the one type it is:
 | -------------------------------------- | --------- |
 | `README.md`                            | how-to    |
 | `AGENTS.md`                            | reference |
+| `docs/eurocircuits.md`                 | reference |
 | `.agents/commit_conventions.md`        | reference |
 | `.agents/documentation_conventions.md` | reference |
 
@@ -19,7 +20,8 @@ conventions allow for a list of what ships.
 
 ## Where things go
 
-- **`docs/`**: none yet.
+- **`docs/`**: what a board maker offers and can make, one file per maker, linked from
+  the README.
 - **`.agents/`**: `commit_conventions.md` (types, scopes, the library check, one part
   per commit), `documentation_conventions.md` (this file).
 

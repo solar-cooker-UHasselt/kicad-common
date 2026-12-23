@@ -29,6 +29,7 @@ symbols/solar_cooker.kicad_sym      # all symbols, one library
 footprints/solar_cooker.pretty/     # all footprints, one .kicad_mod per part
 solar_cooker.3dshapes/              # 3D models, <part>.step, named by the footprints
 design-rules/                       # custom DRC rules, <maker>-<class>.kicad_dru
+docs/eurocircuits.md                # what our board maker offers, its limits and part codes
 justfile                            # recipes: klc (the library conventions check)
 README.md                           # use in a board, layout, the register of parts
 .github/CODEOWNERS                  # who approves pull requests
